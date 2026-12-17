@@ -1,30 +1,24 @@
 <?php
-// Penjualan 3 toko x 4 produk
+// Penjualan 3 toko x 3 produk
 $penjualan = [
-    [10, 12, 8, 15],
-    [5, 7, 6, 9],
-    [20, 18, 22, 25]
+    [10, 5, 8],
+    [7, 9, 4],
+    [12, 3, 6]
 ];
 
-// Harga 4 produk
+// Harga 3 produk
 $harga = [
-    [1000],
-    [2000],
-    [1500],
+    [5000],
+    [8000],
     [3000]
 ];
 
-// Menghitung pendapatan
-$C = [
-    [0],
-    [0],
-    [0]
-];
+$C = [];
 
 for ($i = 0; $i < 3; $i++) {
     $C[$i][0] = 0;
 
-    for ($k = 0; $k < 4; $k++) {
+    for ($k = 0; $k < 3; $k++) {
         $C[$i][0] += $penjualan[$i][$k] * $harga[$k][0];
     }
 
