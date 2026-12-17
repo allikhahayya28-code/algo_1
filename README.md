@@ -45,7 +45,3 @@ Program ini digunakan untuk menghitung determinan matriks 2×2 menggunakan fungs
 Output:
 Determinan = 5
 Determinan tidak nol
-
-Output:
-Determinan = 5
-Determinan tidak nol
