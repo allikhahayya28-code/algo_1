@@ -1,8 +1,9 @@
 # algo_1
 latihan algoritma dan pemrograman
-## latihan 1  
+# latihan 1  
 ### nama: Allikha Fadhya Hayya  
 ### nim: I.2610582  
+### kelas: sore
 
 deskripsi :  
 * **latihan github**  
