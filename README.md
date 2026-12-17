@@ -8,9 +8,7 @@ latihan algoritma dan pemrograman
 deskripsi :  
 * **latihan github**  
 
-PRAKTIKUM MATRIKS
-Allikha Fadhya Hayya, I.2610582, Kelas Sore
-
+# PRAKTIKUM MATRIKS
 1. jumlah.php – Penjumlahan Matriks
 Penjelasan:
 Program ini digunakan untuk menjumlahkan data penjualan dari 3 toko (A, B, dan C) selama 4 minggu menggunakan perulangan.
