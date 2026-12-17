@@ -1,19 +1,33 @@
 <?php
-// nilai: 4 mahasiswa x 3 komponen
-$nilai = [[80,70,90], [60,75,65], [90,85,95], [70,60,80]];
-$bobot = [[30], [30], [40]];   // 3 x 1 (persen)
-$C = [
-    [8100],
-    [6650],
-    [9050],
-    [7100]
+// Penjualan 3 toko x 4 produk
+$penjualan = [
+    [10, 12, 8, 15],
+    [5, 7, 6, 9],
+    [20, 18, 22, 25]
 ];
 
-for ($i = 0; $i < 4; $i++) {
+// Harga 4 produk
+$harga = [
+    [1000],
+    [2000],
+    [1500],
+    [3000]
+];
+
+// Menghitung pendapatan
+$C = [
+    [0],
+    [0],
+    [0]
+];
+
+for ($i = 0; $i < 3; $i++) {
     $C[$i][0] = 0;
-    for ($k = 0; $k < 3; $k++) {
-        $C[$i][0] += $nilai[$i][$k] * $bobot[$k][0];
+
+    for ($k = 0; $k < 4; $k++) {
+        $C[$i][0] += $penjualan[$i][$k] * $harga[$k][0];
     }
-    $akhir = $C[$i][0] / 100;
-    echo "Mahasiswa " . ($i + 1) . ": $akhir\n";
+
+    echo "Toko " . ($i + 1) . ": Rp " . $C[$i][0] . "\n";
 }
+?>

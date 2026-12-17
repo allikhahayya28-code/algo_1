@@ -1,16 +1,28 @@
 <?php
-$M = [[2,1,1], [1,3,2], [1,0,0]];
+// Fungsi determinan matriks 2x2
+function determinan($M) {
+    $a = $M[0][0];
+    $b = $M[0][1];
+    $c = $M[1][0];
+    $d = $M[1][1];
 
-// 3 diagonal turun ke kanan
-$pos = $M[0][0]*$M[1][1]*$M[2][2]
-     + $M[0][1]*$M[1][2]*$M[2][0]
-     + $M[0][2]*$M[1][0]*$M[2][1];
-// 3 diagonal turun ke kiri
-$neg = $M[0][2]*$M[1][1]*$M[2][0]
-     + $M[0][0]*$M[1][2]*$M[2][1]
-     + $M[0][1]*$M[1][0]*$M[2][2];
+    return ($a * $d) - ($b * $c);
+}
 
-$D = $pos - $neg;
-echo "Positif = $pos, Negatif = $neg\n";
+// Matriks 2x2
+$M = [
+    [2, 1],
+    [3, 4]
+];
+
+// Menghitung determinan
+$D = determinan($M);
+
 echo "Determinan = $D\n";
-echo ($D != 0) ? "Jawaban tunggal\n" : "Tidak ada jawaban tunggal\n";
+
+if ($D != 0) {
+    echo "Determinan tidak nol\n";
+} else {
+    echo "Determinan sama dengan nol\n";
+}
+?>

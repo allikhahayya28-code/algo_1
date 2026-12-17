@@ -1,11 +1,17 @@
 <?php
-// nilai: 3 mahasiswa x 4 mapel
-$A = [[85,70,90,75], [60,80,65,88], [92,78,84,70]];
+// Nilai: 3 mahasiswa x 4 mapel
+$A = [
+    [85,70,90,75],
+    [60,80,65,88],
+    [92,78,84,70]
+];
+
+// Transpose: 4 mapel x 3 mahasiswa
 $AT = [
-    [85,60,92],
-    [70,80,78],
-    [90,65,84],
-    [75,88,70]
+    [0,0,0],
+    [0,0,0],
+    [0,0,0],
+    [0,0,0]
 ];
 
 for ($b = 0; $b < 3; $b++) {
@@ -14,7 +20,16 @@ for ($b = 0; $b < 3; $b++) {
     }
 }
 
-// hasil: 4 mapel x 3 mahasiswa
-foreach ($AT as $baris) {
-    echo implode("\t", $baris) . "\n";
+// Menghitung rata-rata tiap mapel
+for ($k = 0; $k < 4; $k++) {
+    $jumlah = 0;
+
+    for ($b = 0; $b < 3; $b++) {
+        $jumlah += $AT[$k][$b];
+    }
+
+    $rata = $jumlah / 3;
+
+    echo "Mapel " . ($k + 1) . ": $rata\n";
 }
+?>
