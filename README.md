@@ -15,6 +15,8 @@ Penjelasan:
 Program ini digunakan untuk menjumlahkan data penjualan dari 3 toko (A, B, dan C) selama 4 minggu menggunakan perulangan.
 
 Output:
+```bash
+
 98    91    109   110
 71    86    78    84
 125   123   134   124
