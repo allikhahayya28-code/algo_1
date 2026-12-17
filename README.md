@@ -1,6 +1,6 @@
-### nama: Allikha Fadhya Hayya  
-### nim: I.2610582  
-### kelas: sore
+### NAMA : ALLIKHA FADHYA HAYYA
+### NIM : I.2610582
+### KELAS : SORE
 
 # algo_1
 latihan algoritma dan pemrograman
@@ -9,7 +9,7 @@ latihan algoritma dan pemrograman
 deskripsi :  
 * **latihan github**  
 
-# PRAKTIKUM MATRIKS
+# Praktikum Matriks
 1. jumlah.php – Penjumlahan Matriks
 Penjelasan:
 Program ini digunakan untuk menjumlahkan data penjualan dari 3 toko (A, B, dan C) selama 4 minggu menggunakan perulangan.
